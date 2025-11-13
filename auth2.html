@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.first{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), /* Dark overlay */
+      url("second.jpg") no-repeat center center/cover;;
+    position: relative;
+background-size: cover;
+color: white;
+width: 500px;
+height: 45vh;
+opacity: 50px;
+text-align: center;
+padding-top: 200px;
+border-top-left-radius: 200px;
+border-bottom-right-radius: 200px;
+}
+.second img{
+     width: 20px;
+}
+.all{
+    display: flex;
+      margin-top: 100px;
+    gap: 50px;
+    margin-left: 130px;
+}
+input[type="text"]{
+    width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+}
+
+        .hinput-icon1 {
+            background-image: url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/icons/person-circle.svg');
+            background-repeat: no-repeat;
+            background-position: 10px center;
+            background-size: 18px;
+            padding-left: 40px;
+            /* space for icon */
+            max-width: 400px;
+        }
+
+        
+
+        .hinput-icon3 {
+            background-image: url('https://raw.githubusercontent.com/twbs/icons/main/icons/lock.svg'
+                );
+            background-repeat: no-repeat;
+            background-position: 10px center;
+            background-size: 18px;
+            padding-left: 40px;
+            /* space for icon */
+            max-width: 400px;
+        }
+
+        
+
+        .hpassword-wrapper {
+            position: relative;
+            max-width: 400px;
+        }
+
+        .hpassword-wrapper input {
+            width: 100%;
+            padding-right: 40px;
+            /* space for eye */
+        }
+
+        .hpassword-wrapper .eye-icon {
+            position: absolute;
+            right: 12px;
+            top: 45px;
+            transform: translatey(-50%);
+            color: #777;
+            font-size: 18px;
+            pointer-events: none;
+            /* prevents blocking typing */
+        }
+
+        .hfourth button {
+            justify-content: center;
+        }
+.submit{
+    width: 100%;
+      padding: 12px;
+      background-color: #14365c;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+}
+       
+
+        .hb2 i{
+      color: #1877F2;
+    }
+
+    /* Google Multi-color effect */
+    .hb1 i {
+      background: linear-gradient(90deg, #EA4335 25%, #FBBC05 45%, #34A853 65%, #4285F4 85%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hbut button:hover{
+
+        background-color: rgb(200, 194, 194);
+    }
+     .hbutt button:hover{
+  background-color: #073775;
+    }
+
+
+    input[type="text"],[type="email"],[type="submit"]{
+       
+        height: 6vh;
+        background-color: #e4dfdf;
+        border-radius: 5px;
+      
+    }
+    .hbutt button{
+        background-color: #073775;
+        
+        height: 6vh;
+    }
+        .hbutt a{
+      
+        
+      color: white;
+      text-decoration: none;
+    }
+    .hthird a{
+        margin-left: 180px;
+    }
+    .bt {
+          width: 100%;
+  padding: 10px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+    }
+</style>
+<body>
+    <div class="all">
+    <div class="first">
+       <h1>Welcome Back</h1> 
+       <p>Glad to see you again! Access your account to explore more</p>
+
+    </div>
+    <div class="second">
+<div class="buttons">
+        <button class="bu-1"><img src="fragoo-removebg-preview.png" alt="">google
+
+        </button>
+        <button class="bu-2">
+ <img src="frafb-removebg-preview.png" alt="">   facebook
+        </button>
+    </div>
+    <div class="hpara pt-4 ps-2">
+                <p>________________ or sign in with email ________________</p>
+            </div>
+            <div class="mb3">
+
+                <form class="p4 w-100">
+                    <div class="mb3">
+                        <label for="user" class="form-label"></label>
+                        <input  type="text" class="form-control hinput-icon1" placeholder="Enter your username">
+                    </div>
+                  
+                    <div class="mb4 hpassword-wrapper">
+                        <label for="password" class="form-label"></label>
+                        <input type="text" class="form-control hinput-icon3" placeholder="Enter your password">
+                        <i class="bi bi-eye-slash eye-icon"></i>
+                    </div>
+                  
+                    <div class="mb3 pt-2 hthird text-center ps-5 ms-5">
+                        <a href="#">Forgot password?</a>
+
+                    </div>  
+
+                    <div class="mb3 hfourth pt-3 hbutt ">
+                        <button type="submit" class="bt  w-100 "><a href="index.html">Log in</a></button>
+
+                    </div>
+
+                    <div class="mb5 pt-3 text-center hfifth">
+                        <p id="signin">Already have an accound? <a href="first.html">Sign up</a></p>
+
+                    </div>
+
+                </form>
+
+            </div>
+    </div>
+    </div>
+</body>
+</html>

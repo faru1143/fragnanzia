@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+.head {
+      background-color: #00354B;
+      color: #FFFFFF;
+      text-align: center;
+      max-width: 1960px;
+      height: 5vh;
+      margin-top: 80px;
+      padding-top: 10px;
+      letter-spacing: 2px;
+
+
+
+
+
+
+    }
+
+    .nav{
+        display: flex;
+        gap: 50px;
+    }
+.n2 {
+    display: flex;
+    margin-left: 120px;
+   
+    
+}
+.n2 ul{
+    display: flex;
+     gap: 50px;
+     margin-left: -100px;
+     list-style-type: none;
+}
+
+.nav button{
+   
+   margin-top: 40px;
+   border-radius: 20px;
+   width: 8%;
+   height: 5vh;
+   background: none;
+   margin-left:-60px;
+   
+  
+}
+.button svg{
+
+}
+
+
+    .c2,
+    .c3,
+    .c4,
+    .c5,
+    .c6 {
+      position: relative;
+      /* keep stars and labels fixed */
+      flex: 0 0 auto;
+      /* prevent shrinking in horizontal scroll */
+      overflow: hidden;
+      /* ensures zoom stays inside */
+      border-radius: 20px;
+    }
+
+
+    .c1 {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      /* heading left, arrows right */
+      align-items: center;
+      background-color: white;
+      /* optional to overlay on images */
+      padding: 10px 0;
+      z-index: 10;
+    }
+
+    .cicon i {
+      font-size: 30px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    .c1 h4 {
+
+      top: 0;
+      margin-left: 10px;
+
+
+    }
+
+    .coll {
+      display: flex;
+      gap: 50px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding-bottom: 20px;
+    }
+
+    .coll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .red img {
+      width: 100%;
+      background-color: white;
+      border-bottom-right-radius: 90px;
+      border-top-left-radius: 90px;
+      box-shadow: 0px 0px 4px #00000040;
+      height: 40vh;
+      position: relative;
+    }
+
+    .redstar {
+      position: absolute;
+      /* relative to .c2/.c3/.c4 etc. */
+      width: 20%;
+      /* adjust as needed */
+      top: 10px;
+      /* distance from top of image */
+      left: 30px;
+      /* distance from left of image */
+      transform: rotate(-20deg);
+      z-index: 2;
+    }
+
+    .st{
+      position: absolute;
+      /* relative to .c2/.c3/.c4 etc. */
+
+      margin-top: -250px;
+      color: white;
+      margin-left: 30px;
+      display: flex;
+      font-weight: 600;
+      transform: rotate(-40deg);
+      z-index: 2;
+    }
+
+    .para1 {
+      font-weight: 600;
+
+    }
+
+
+    .para3 {
+      text-decoration: line-through;
+      font-size: 15px;
+      padding-left: 10px;
+      color: #979393;
+    }
+
+    .c2 button {
+      width: 100%;
+      height: 5vh;
+      background-color: #00354B;
+      border-radius: 5px;
+
+    }
+
+    .c2 button a {
+
+      text-decoration: none;
+      color: #FFFFFF;
+
+    }
+
+    .para2 strong {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .black img {
+      width: 100%;
+      background-color: white;
+      border-bottom-right-radius: 90px;
+      border-top-left-radius: 90px;
+      box-shadow: 0px 0px 4px #00000040;
+      height: 40vh;
+      position: relative;
+    }
+
+    .c3 button {
+      width: 100%;
+      height: 5vh;
+      background-color: #00354B;
+      border-radius: 5px;
+
+    }
+
+    .c3 button a {
+
+      text-decoration: none;
+      color: #FFFFFF;
+
+    }
+
+    .brown img {
+      width: 100%;
+      background-color: white;
+      border-bottom-right-radius: 90px;
+      border-top-left-radius: 90px;
+      box-shadow: 0px 0px 4px #00000040;
+      height: 40vh;
+      position: relative;
+    }
+
+    .c4 button {
+      width: 100%;
+      height: 5vh;
+      background-color: #00354B;
+      border-radius: 5px;
+
+    }
+
+    .c4 button a {
+
+      text-decoration: none;
+      color: #FFFFFF;
+
+    }
+
+    .blue img {
+      width: 100%;
+      background-color: white;
+      border-bottom-right-radius: 90px;
+      border-top-left-radius: 90px;
+      box-shadow: 0px 0px 4px #00000040;
+      height: 40vh;
+      position: relative;
+    }
+
+    .c5 button {
+      width: 100%;
+      height: 5vh;
+      background-color: #00354B;
+      border-radius: 5px;
+
+    }
+
+    .c5 button a {
+
+      text-decoration: none;
+      color: #FFFFFF;
+
+    }
+
+    .coffee img {
+      width: 100%;
+      background-color: white;
+      border-bottom-right-radius: 90px;
+      border-top-left-radius: 90px;
+      box-shadow: 0px 0px 4px #00000040;
+      height: 40vh;
+      position: relative;
+
+    }
+
+    .c6 button {
+      width: 100%;
+      height: 5vh;
+      background-color: #00354B;
+      border-radius: 5px;
+
+    }
+
+    .c6 button a {
+
+      text-decoration: none;
+      color: #FFFFFF;
+
+    }
+
+    .c6 {
+      margin-right: -8500px;
+    }
+
+    .coll img {
+      transition: border-radius 0.5s, transform 0.5s;
+      /* smooth hover */
+    }
+
+    .coll img:hover {
+      border-top-left-radius: 0;
+      border-top-right-radius: 90px;
+      border-bottom-right-radius: 0;
+      border-bottom-left-radius: 90px;
+      transform: scale(1.05);
+      /* optional: slight zoom on hover */
+    }
+
+    .art {
+      font-size: 18px;
+    }
+
+    .new {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      margin-left: 200px;
+      overflow: hidden;
+      width: 70%;
+      border-radius: 10px;
+      gap: 20px;
+    }
+
+    .new img {
+      width: 100%;
+      transition: transform 0.4s ease, width 0.4s ease;
+      filter: brightness(55%);
+      border-radius: 10px;
+      flex: 1;
+      /* Make images flexible inside the container */
+      max-width: 100%;
+    }
+
+    /* Hovered image grows slightly */
+    .new img:hover {
+      transform: scale(1.05);
+      z-index: 1;
+    }
+
+    /* Only images to the right of the hovered image will shrink */
+    .new:hover img {
+      transform: scale(0.95);
+    }
+
+    /* Hovered image overrides the shrink effect */
+    .new img:hover {
+      transform: scale(1.15);
+    }
+    .coll{
+    justify-content: center;
+    gap: 100px;
+    }
+    .fb button{
+       
+        text-align: center;
+        align-items: center;
+        margin-left: 640px;
+        width: 13%;
+        height: 5vh;
+        background: none;
+    }
+
+     .footer{
+  display: flex;
+  gap: 50px;
+  background: rgba(139, 184, 190, 1);
+border-bottom: 2px solid black;
+height: 45vh;
+}
+.f1{
+  display: flex;
+  gap: 80px;
+  width: 40%;
+} 
+
+.footer h2{
+  color: rgba(0, 53, 75, 1);
+  font-weight: 800;
+ padding-top: 90px;
+ width: 60%;
+ padding-left: 50px;
+ 
+
+}
+.footer h5{
+  font-weight: bold;
+  font-size: 20px;
+}
+.footer p{
+  font-weight:400;
+}
+.f5{
+  display: flex;
+   background: rgba(139, 184, 190, 1);
+   gap: 590px;
+   padding-top: 10px;
+   height: 10vh;
+}
+.f5 ul{
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+.f6 p{
+  padding-top: 10px;
+}
+.re {
+    color: rgba(0, 53, 75, 1);
+    font-weight: 500;
+
+}
+
+    </style>
+</head>
+<body>
+    <div class="head">
+    <h6>ENJOY FESTIVE DISCOUNTS! FREE SHIPPING ABOVE 999!</h6>
+  </div>
+
+  <div class="nav ">
+    <div class="nav1 p-4 ms-3">
+    <h3 class="fw-bold">All Products</h3>
+    <p class="fw-light">Home >products</p>
+</div>
+    <div class="n2 p-5 ">
+
+       <ul>
+        <li>Sort By:</li>
+        <li class="re">Relevence</li>
+        <li>Newest First</li>
+        <li>Popularity</li>
+        <li>Price--Low to High</li>
+        <li>Price--High to Low</li>
+        
+       </ul>
+
+     
+    </div>
+      <button > <strong>Filter </strong><svg width="15" height="15" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24.7918 14L10.3777 14M5.28983 14H3.2085M5.28983 14C5.28983 13.3255 5.55779 12.6786 6.03475 12.2016C6.51172 11.7247 7.15863 11.4567 7.83316 11.4567C8.5077 11.4567 9.1546 11.7247 9.63157 12.2016C10.1085 12.6786 10.3765 13.3255 10.3765 14C10.3765 14.6746 10.1085 15.3215 9.63157 15.7984C9.1546 16.2754 8.5077 16.5434 7.83316 16.5434C7.15863 16.5434 6.51172 16.2754 6.03475 15.7984C5.55779 15.3215 5.28983 14.6746 5.28983 14ZM24.7918 21.7082H18.0858M18.0858 21.7082C18.0858 22.3829 17.8172 23.0305 17.3401 23.5076C16.8631 23.9847 16.216 24.2527 15.5413 24.2527C14.8668 24.2527 14.2199 23.9836 13.7429 23.5066C13.266 23.0296 12.998 22.3827 12.998 21.7082M18.0858 21.7082C18.0858 21.0335 17.8172 20.387 17.3401 19.91C16.8631 19.4329 16.216 19.1649 15.5413 19.1649C14.8668 19.1649 14.2199 19.4328 13.7429 19.9098C13.266 20.3868 12.998 21.0337 12.998 21.7082M12.998 21.7082H3.2085M24.7918 6.29187L21.1693 6.29187M16.0815 6.29187L3.2085 6.29187M16.0815 6.29187C16.0815 5.61733 16.3495 4.97043 16.8264 4.49346C17.3034 4.01649 17.9503 3.74854 18.6248 3.74854C18.9588 3.74854 19.2895 3.81432 19.5981 3.94213C19.9067 4.06995 20.1871 4.25729 20.4232 4.49346C20.6594 4.72963 20.8467 5.01001 20.9746 5.31858C21.1024 5.62715 21.1682 5.95787 21.1682 6.29187C21.1682 6.62586 21.1024 6.95659 20.9746 7.26516C20.8467 7.57373 20.6594 7.85411 20.4232 8.09028C20.1871 8.32645 19.9067 8.51379 19.5981 8.6416C19.2895 8.76942 18.9588 8.8352 18.6248 8.8352C17.9503 8.8352 17.3034 8.56724 16.8264 8.09028C16.3495 7.61331 16.0815 6.9664 16.0815 6.29187Z" stroke="black" stroke-width="1.64706" stroke-miterlimit="10" stroke-linecap="round"/>
+</svg>
+</button>
+  </div>
+
+  <div class="collection mt-2 p-5 ms-5">
+
+   
+
+    <div class="coll">
+
+      <div class="c4 mt-2 p-2">
+        <div class="red">
+          <img src="red.png" alt="">
+        
+          <p class="st">New</p>
+
+        </div>
+        <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="purchase.html">Add to Cart</a></button>
+
+      </div>
+ <div class="c2 mt-2 p-2">
+        <div class="brown">
+          <img src="ex3.png" alt="">
+         
+          <p class="st">New</p>
+
+        </div>
+       <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+
+
+     <div class="c5 mt-2 p-2">
+        <div class="blue">
+          <img src="ex5.png" alt="">
+         
+          <p class="st">New</p>
+
+        </div>
+      <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+    
+        
+    </div>
+
+     <div class="coll">
+
+      <div class="c4 mt-2 p-2">
+        <div class="brown">
+          <img src="brown.jpg" alt="">
+          
+          <p class="st">New</p>
+
+        </div>
+      <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+ <div class="c2 mt-2 p-2">
+        <div class="red">
+          <img src="ex7.png" alt="">
+        
+          <p class="st">New</p>
+
+        </div>
+       <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+
+
+     <div class="c5 mt-2 p-2">
+        <div class="blue">
+          <img src="ex4.png" alt="">
+          
+          <p class="st">New</p>
+
+        </div>
+        <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+     
+        
+    </div>
+
+    <div class="coll">
+
+      <div class="c4 mt-2 p-2">
+        <div class="brown">
+          <img src="coffee.jpg" alt="">
+         
+          <p class="st">New</p>
+
+        </div>
+       <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+ <div class="c2 mt-2 p-2">
+        <div class="red">
+          <img src="ex2.jpg" alt="">
+         
+          <p class="st">New</p>
+
+        </div>
+        <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+
+
+     <div class="c5 mt-2 p-2">
+        <div class="blue">
+          <img src="blue.jpg" alt="">
+         
+          <p class="st">New</p>
+
+        </div>
+        <p class="mt-2 para1">Kyros Eau De Parfum 100ml <br>for Men</p>
+        <p class="para2 "> <strong>RS 899</strong> <span class="para3">RS 2000</span></p>
+        <button><a href="#">Add to Cart</a></button>
+
+      </div>
+     
+        
+    </div>
+
+    
+  </div>
+
+  <div class="mt-3 ms-5 fb">
+    <button class="text-center fw-bold">Load More</button>
+  </div>
+
+
+  <div class="footer mt-5 p-5">
+
+<h2>Fragranzia</h2>
+
+<div class="f1">
+
+  <div class="f2">
+    <h5>pages</h5>
+
+  <p>Home</p>
+  <p>Products</p>
+  <p>Gifting</p>
+  <p>About</p>
+  <p>Profile</p>
+  </div>
+
+   <div class="f3">
+    <h5>Quick Links</h5>
+
+  <p>Privacy Policy</p>
+  <p>Terms and <br>Conditions</p>
+  <p>FAQs</p>
+  <p>Customer <br>Service</p>
+  <p>Profile</p>
+  </div>
+
+  <div class="f4">
+
+    <p><i class="bi bi-envelope"></i> ftrafurniture@gmail.com</p>
+    <p><i class="bi bi-telephone"></i> +91 9876543210</p>
+    <h5>Social Media</h5>
+    <i class="bi bi-instagram"></i>
+    <i class="bi bi-facebook"></i>
+    <i class="bi bi-twitter-x"></i>
+    <i class="bi bi-youtube"></i>
+    <i class="bi bi-linkedin"></i>
+  </div>
+</div>
+
+
+  </div>
+<div class="f5">
+  <ul>
+    <li>Web Accessiblity |</li>
+    <li>Terms Of Use |</li>
+    <li>Privacy statement |</li>
+    <li>Contact Us</li>
+     </ul>
+
+     <div class="f6">
+      <p>© 2024 fragranzia Company. All rights reserved.</p>
+     </div>
+</div>
+
+  
+</body>
+</html>
